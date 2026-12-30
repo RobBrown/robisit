@@ -70,6 +70,16 @@ for (const [name, file] of [
   });
 }
 
+test('every article names its author and its publish date in the head', async () => {
+  for (const file of fs.readdirSync(path.join(__dirname, '../_articles')).filter((f) => f.endsWith('.md'))) {
+    const date = /^date: (\S+)$/m.exec(fs.readFileSync(path.join(__dirname, '../_articles', file), 'utf8'))[1];
+    const head = fs.readFileSync(path.join(SITE, 'thoughts', file.replace(/\.md$/, ''), 'index.html'), 'utf8').split('</head>')[0];
+    expect(head, file).toContain('<meta name="author" content="Rob Brown">');
+    expect(head, file).toContain(`<meta property="article:published_time" content="${date}">`);
+    expect(head, file).toContain(`<meta name="publish_date" property="og:publish_date" content="${date}">`);
+  }
+});
+
 test('non-carded post loads no deck assets', async ({ page }) => {
   const urls = [];
   page.on('request', (r) => urls.push(r.url()));
