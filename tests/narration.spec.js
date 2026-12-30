@@ -456,7 +456,8 @@ test.describe('playback', () => {
 
   test('a start the browser blocks (autoplay policy) rests silently, with no warning', async ({ page }) => {
     const warnings = [];
-    page.on('console', (m) => { if (m.type() === 'warning') warnings.push(m.text()); });
+    // PostHog warns that it drops events from automated browsers; that is not the deck's.
+    page.on('console', (m) => { if (m.type() === 'warning' && !m.text().startsWith('[PostHog.js]')) warnings.push(m.text()); });
     await page.addInitScript(() => {
       HTMLMediaElement.prototype.play = function () { return Promise.reject(new DOMException('blocked', 'NotAllowedError')); };
     });
