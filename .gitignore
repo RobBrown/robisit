@@ -20,3 +20,4 @@ application_default_credentials.json
 *.tmp-*
 # google-github-actions/auth writes its credentials file into the workspace.
 gha-creds-*.json
+card-change/
