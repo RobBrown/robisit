@@ -76,11 +76,15 @@ jobs:
           # Only generated narration is ever committed (never the auth step's credentials file).
           git add assets/narration _includes/narration
           if git diff --cached --quiet; then echo "No new narration."; exit 0; fi
-          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
-            commit -q -m "content(narration): generate narration for carded posts"
+          # Set for the whole job: the rebase below writes a commit too.
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "content(narration): generate narration for carded posts"
+          pushed=false
           for i in 1 2 3; do
-            git pull -q --rebase origin main && git push -q origin HEAD:main && break
+            if git pull -q --rebase origin main && git push -q origin HEAD:main; then pushed=true; break; fi
             sleep 5
           done
+          if [ "$pushed" != true ]; then echo "::error::Generated files could not be pushed to main. Re-run this workflow."; exit 1; fi
           gh api -X POST "repos/${{ github.repository }}/pages/builds" --silent
           git log -1 --stat --format='Committed %h: %s'
