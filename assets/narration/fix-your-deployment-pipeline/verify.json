@@ -1,0 +1,160 @@
+{
+  "cardId": "verify",
+  "hash": "04d6f565481db9435e306555bc11ada9439739db3c2fdf777e30d5be5166c366",
+  "voice": "en-US-Casual-K",
+  "segmentation": "v1",
+  "audio": "/assets/narration/fix-your-deployment-pipeline/verify.mp3",
+  "duration": 30.312,
+  "phrases": [
+    {
+      "id": "p0",
+      "text": "Writing code got cheap.",
+      "start": 0.094,
+      "end": 1.506
+    },
+    {
+      "id": "p1",
+      "text": "Checking it didn't.",
+      "start": 1.506,
+      "end": 2.691
+    },
+    {
+      "id": "p2",
+      "text": "Agents produce working",
+      "start": 2.691,
+      "end": 3.731
+    },
+    {
+      "id": "p3",
+      "text": "changes in minutes,",
+      "start": 3.731,
+      "end": 5.104
+    },
+    {
+      "id": "p4",
+      "text": "all day.",
+      "start": 5.104,
+      "end": 6.396
+    },
+    {
+      "id": "p5",
+      "text": "Your engineers cannot",
+      "start": 6.396,
+      "end": 7.467
+    },
+    {
+      "id": "p6",
+      "text": "carefully read that many,",
+      "start": 7.467,
+      "end": 9.032
+    },
+    {
+      "id": "p7",
+      "text": "so trust has",
+      "start": 9.032,
+      "end": 9.866
+    },
+    {
+      "id": "p8",
+      "text": "to come from evidence.",
+      "start": 9.866,
+      "end": 11.575
+    },
+    {
+      "id": "p9",
+      "text": "Tests, previews",
+      "start": 11.575,
+      "end": 13.077
+    },
+    {
+      "id": "p10",
+      "text": "against realistic data",
+      "start": 13.077,
+      "end": 14.296
+    },
+    {
+      "id": "p11",
+      "text": "and automated review",
+      "start": 14.296,
+      "end": 15.435
+    },
+    {
+      "id": "p12",
+      "text": "all produce that evidence,",
+      "start": 15.435,
+      "end": 17.14
+    },
+    {
+      "id": "p13",
+      "text": "and all",
+      "start": 17.14,
+      "end": 17.574
+    },
+    {
+      "id": "p14",
+      "text": "of it runs",
+      "start": 17.574,
+      "end": 18.005
+    },
+    {
+      "id": "p15",
+      "text": "in your pipeline.",
+      "start": 18.005,
+      "end": 19.548
+    },
+    {
+      "id": "p16",
+      "text": "You can give agents",
+      "start": 19.548,
+      "end": 20.394
+    },
+    {
+      "id": "p17",
+      "text": "as much independence",
+      "start": 20.394,
+      "end": 21.263
+    },
+    {
+      "id": "p18",
+      "text": "as your pipeline",
+      "start": 21.263,
+      "end": 21.952
+    },
+    {
+      "id": "p19",
+      "text": "can check,",
+      "start": 21.952,
+      "end": 23.073
+    },
+    {
+      "id": "p20",
+      "text": "and no more.",
+      "start": 23.073,
+      "end": 24.527
+    },
+    {
+      "id": "p21",
+      "text": "If the pipeline is slow,",
+      "start": 24.527,
+      "end": 26.178
+    },
+    {
+      "id": "p22",
+      "text": "costly or easy to fool,",
+      "start": 26.178,
+      "end": 28.147
+    },
+    {
+      "id": "p23",
+      "text": "a person stays",
+      "start": 28.147,
+      "end": 28.948
+    },
+    {
+      "id": "p24",
+      "text": "in every loop.",
+      "start": 28.948,
+      "end": 30.312
+    }
+  ]
+}

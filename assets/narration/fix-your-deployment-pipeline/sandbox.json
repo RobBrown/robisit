@@ -1,0 +1,148 @@
+{
+  "cardId": "sandbox",
+  "hash": "3f0282e93ef17c05e48baaa6f90782b84c196c766e2c3d7a547c3d47e47082bb",
+  "voice": "en-US-Casual-K",
+  "segmentation": "v1",
+  "audio": "/assets/narration/fix-your-deployment-pipeline/sandbox.mp3",
+  "duration": 24.96,
+  "phrases": [
+    {
+      "id": "p0",
+      "text": "A firm boundary",
+      "start": 0.089,
+      "end": 0.871
+    },
+    {
+      "id": "p1",
+      "text": "lets agents work unsupervised.",
+      "start": 0.871,
+      "end": 3.025
+    },
+    {
+      "id": "p2",
+      "text": "When the sandbox",
+      "start": 3.025,
+      "end": 3.805
+    },
+    {
+      "id": "p3",
+      "text": "cannot touch production,",
+      "start": 3.805,
+      "end": 5.343
+    },
+    {
+      "id": "p4",
+      "text": "you no longer need",
+      "start": 5.343,
+      "end": 6.123
+    },
+    {
+      "id": "p5",
+      "text": "to watch what",
+      "start": 6.123,
+      "end": 6.61
+    },
+    {
+      "id": "p6",
+      "text": "happens inside it.",
+      "start": 6.61,
+      "end": 8.231
+    },
+    {
+      "id": "p7",
+      "text": "Agents can install packages,",
+      "start": 8.231,
+      "end": 10.067
+    },
+    {
+      "id": "p8",
+      "text": "break things",
+      "start": 10.067,
+      "end": 10.641
+    },
+    {
+      "id": "p9",
+      "text": "and try again",
+      "start": 10.641,
+      "end": 11.248
+    },
+    {
+      "id": "p10",
+      "text": "without asking anyone.",
+      "start": 11.248,
+      "end": 13.018
+    },
+    {
+      "id": "p11",
+      "text": "The limit",
+      "start": 13.018,
+      "end": 13.377
+    },
+    {
+      "id": "p12",
+      "text": "around the sandbox",
+      "start": 13.377,
+      "end": 14.272
+    },
+    {
+      "id": "p13",
+      "text": "is what makes",
+      "start": 14.272,
+      "end": 14.761
+    },
+    {
+      "id": "p14",
+      "text": "that freedom safe.",
+      "start": 14.761,
+      "end": 16.075
+    },
+    {
+      "id": "p15",
+      "text": "Your people stop",
+      "start": 16.075,
+      "end": 16.808
+    },
+    {
+      "id": "p16",
+      "text": "reading every change",
+      "start": 16.808,
+      "end": 17.761
+    },
+    {
+      "id": "p17",
+      "text": "and start looking",
+      "start": 17.761,
+      "end": 18.361
+    },
+    {
+      "id": "p18",
+      "text": "after the gate",
+      "start": 18.361,
+      "end": 18.959
+    },
+    {
+      "id": "p19",
+      "text": "between the two pools.",
+      "start": 18.959,
+      "end": 20.787
+    },
+    {
+      "id": "p20",
+      "text": "You earn the ability",
+      "start": 20.787,
+      "end": 21.671
+    },
+    {
+      "id": "p21",
+      "text": "to grant autonomy by building",
+      "start": 21.671,
+      "end": 23.111
+    },
+    {
+      "id": "p22",
+      "text": "a boundary you trust.",
+      "start": 23.111,
+      "end": 24.96
+    }
+  ]
+}

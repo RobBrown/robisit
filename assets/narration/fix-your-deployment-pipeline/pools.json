@@ -1,0 +1,154 @@
+{
+  "cardId": "pools",
+  "hash": "e0d15ab5b2f3800e82d0ba778d16ab5d8219b8e732e41a4175c8f87f718d9d82",
+  "voice": "en-US-Casual-K",
+  "segmentation": "v1",
+  "audio": "/assets/narration/fix-your-deployment-pipeline/pools.mp3",
+  "duration": 27.6,
+  "phrases": [
+    {
+      "id": "p0",
+      "text": "Split your build",
+      "start": 0.066,
+      "end": 0.738
+    },
+    {
+      "id": "p1",
+      "text": "machines by trust.",
+      "start": 0.738,
+      "end": 2.221
+    },
+    {
+      "id": "p2",
+      "text": "Use two groups",
+      "start": 2.221,
+      "end": 2.926
+    },
+    {
+      "id": "p3",
+      "text": "of build machines.",
+      "start": 2.926,
+      "end": 4.501
+    },
+    {
+      "id": "p4",
+      "text": "The first runs",
+      "start": 4.501,
+      "end": 5.146
+    },
+    {
+      "id": "p5",
+      "text": "every unmerged change",
+      "start": 5.146,
+      "end": 6.28
+    },
+    {
+      "id": "p6",
+      "text": "and can reach",
+      "start": 6.28,
+      "end": 6.844
+    },
+    {
+      "id": "p7",
+      "text": "staging at most.",
+      "start": 6.844,
+      "end": 8.591
+    },
+    {
+      "id": "p8",
+      "text": "The second runs only approved,",
+      "start": 8.591,
+      "end": 10.423
+    },
+    {
+      "id": "p9",
+      "text": "merged code and is",
+      "start": 10.423,
+      "end": 11.387
+    },
+    {
+      "id": "p10",
+      "text": "the one route",
+      "start": 11.387,
+      "end": 11.9
+    },
+    {
+      "id": "p11",
+      "text": "to production.",
+      "start": 11.9,
+      "end": 13.317
+    },
+    {
+      "id": "p12",
+      "text": "Nothing in the first",
+      "start": 13.317,
+      "end": 14.141
+    },
+    {
+      "id": "p13",
+      "text": "group can call the second.",
+      "start": 14.141,
+      "end": 15.595
+    },
+    {
+      "id": "p14",
+      "text": "Most teams split machines",
+      "start": 15.595,
+      "end": 16.894
+    },
+    {
+      "id": "p15",
+      "text": "by job size,",
+      "start": 16.894,
+      "end": 18.301
+    },
+    {
+      "id": "p16",
+      "text": "with fast ones",
+      "start": 18.301,
+      "end": 18.976
+    },
+    {
+      "id": "p17",
+      "text": "for tests and large",
+      "start": 18.976,
+      "end": 19.931
+    },
+    {
+      "id": "p18",
+      "text": "ones for builds.",
+      "start": 19.931,
+      "end": 21.442
+    },
+    {
+      "id": "p19",
+      "text": "That saves money",
+      "start": 21.442,
+      "end": 22.267
+    },
+    {
+      "id": "p20",
+      "text": "and leaves",
+      "start": 22.267,
+      "end": 22.741
+    },
+    {
+      "id": "p21",
+      "text": "the exposure unchanged.",
+      "start": 22.741,
+      "end": 24.44
+    },
+    {
+      "id": "p22",
+      "text": "Splitting by trust limits what",
+      "start": 24.44,
+      "end": 25.87
+    },
+    {
+      "id": "p23",
+      "text": "a bad change can damage.",
+      "start": 25.87,
+      "end": 27.6
+    }
+  ]
+}

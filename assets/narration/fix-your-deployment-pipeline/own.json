@@ -1,0 +1,148 @@
+{
+  "cardId": "own",
+  "hash": "9a8396e203b736f2c770802c63e0fef5bb92c3fb1ec629c10e8e98302a7e8912",
+  "voice": "en-US-Casual-K",
+  "segmentation": "v1",
+  "audio": "/assets/narration/fix-your-deployment-pipeline/own.mp3",
+  "duration": 31.584,
+  "phrases": [
+    {
+      "id": "p0",
+      "text": "Metered checking gets rationed.",
+      "start": 0.132,
+      "end": 1.976
+    },
+    {
+      "id": "p1",
+      "text": "A hosted Linux",
+      "start": 1.976,
+      "end": 2.684
+    },
+    {
+      "id": "p2",
+      "text": "build minute costs $0.006,",
+      "start": 2.684,
+      "end": 5.756
+    },
+    {
+      "id": "p3",
+      "text": "so $1,000",
+      "start": 5.756,
+      "end": 6.873
+    },
+    {
+      "id": "p4",
+      "text": "a month buys",
+      "start": 6.873,
+      "end": 7.475
+    },
+    {
+      "id": "p5",
+      "text": "about 2,800 hours.",
+      "start": 7.475,
+      "end": 9.713
+    },
+    {
+      "id": "p6",
+      "text": "That runs out",
+      "start": 9.713,
+      "end": 10.274
+    },
+    {
+      "id": "p7",
+      "text": "quickly when every",
+      "start": 10.274,
+      "end": 11.174
+    },
+    {
+      "id": "p8",
+      "text": "change triggers tests,",
+      "start": 11.174,
+      "end": 12.739
+    },
+    {
+      "id": "p9",
+      "text": "a preview",
+      "start": 12.739,
+      "end": 13.408
+    },
+    {
+      "id": "p10",
+      "text": "and an agent review.",
+      "start": 13.408,
+      "end": 15.308
+    },
+    {
+      "id": "p11",
+      "text": "When each minute is billed,",
+      "start": 15.308,
+      "end": 16.735
+    },
+    {
+      "id": "p12",
+      "text": "teams skip checks",
+      "start": 16.735,
+      "end": 17.621
+    },
+    {
+      "id": "p13",
+      "text": "to save money.",
+      "start": 17.621,
+      "end": 19.093
+    },
+    {
+      "id": "p14",
+      "text": "On machines you own,",
+      "start": 19.093,
+      "end": 20.669
+    },
+    {
+      "id": "p15",
+      "text": "the cost is mostly fixed",
+      "start": 20.669,
+      "end": 21.971
+    },
+    {
+      "id": "p16",
+      "text": "and extra checks add little.",
+      "start": 21.971,
+      "end": 23.899
+    },
+    {
+      "id": "p17",
+      "text": "They can also sit",
+      "start": 23.899,
+      "end": 24.583
+    },
+    {
+      "id": "p18",
+      "text": "inside your network,",
+      "start": 24.583,
+      "end": 25.727
+    },
+    {
+      "id": "p19",
+      "text": "next to realistic test data.",
+      "start": 25.727,
+      "end": 27.968
+    },
+    {
+      "id": "p20",
+      "text": "Small teams can start",
+      "start": 27.968,
+      "end": 29.023
+    },
+    {
+      "id": "p21",
+      "text": "on hosted machines",
+      "start": 29.023,
+      "end": 30.033
+    },
+    {
+      "id": "p22",
+      "text": "with tighter permissions.",
+      "start": 30.033,
+      "end": 31.584
+    }
+  ]
+}

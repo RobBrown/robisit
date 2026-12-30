@@ -1,0 +1,184 @@
+{
+  "cardId": "modernize",
+  "hash": "b201911eb07eba699d16f4c7f0e97c28af007c8cfca1f6ea6819255cb9b7c541",
+  "voice": "en-US-Casual-K",
+  "segmentation": "v1",
+  "audio": "/assets/narration/fix-your-deployment-pipeline/modernize.mp3",
+  "duration": 25.296,
+  "phrases": [
+    {
+      "id": "p0",
+      "text": "Your pipeline was",
+      "start": 0.093,
+      "end": 0.813
+    },
+    {
+      "id": "p1",
+      "text": "built for people.",
+      "start": 0.813,
+      "end": 2.014
+    },
+    {
+      "id": "p2",
+      "text": "Most pipelines assume",
+      "start": 2.014,
+      "end": 2.955
+    },
+    {
+      "id": "p3",
+      "text": "a person pushes",
+      "start": 2.955,
+      "end": 3.703
+    },
+    {
+      "id": "p4",
+      "text": "code a few",
+      "start": 3.703,
+      "end": 4.195
+    },
+    {
+      "id": "p5",
+      "text": "times a day",
+      "start": 4.195,
+      "end": 4.86
+    },
+    {
+      "id": "p6",
+      "text": "and a colleague",
+      "start": 4.86,
+      "end": 5.468
+    },
+    {
+      "id": "p7",
+      "text": "reads it.",
+      "start": 5.468,
+      "end": 6.643
+    },
+    {
+      "id": "p8",
+      "text": "A team",
+      "start": 6.643,
+      "end": 7.014
+    },
+    {
+      "id": "p9",
+      "text": "with agents needs",
+      "start": 7.014,
+      "end": 7.787
+    },
+    {
+      "id": "p10",
+      "text": "a fresh environment",
+      "start": 7.787,
+      "end": 8.66
+    },
+    {
+      "id": "p11",
+      "text": "for every change,",
+      "start": 8.66,
+      "end": 9.974
+    },
+    {
+      "id": "p12",
+      "text": "test data that behaves",
+      "start": 9.974,
+      "end": 10.992
+    },
+    {
+      "id": "p13",
+      "text": "like production,",
+      "start": 10.992,
+      "end": 12.194
+    },
+    {
+      "id": "p14",
+      "text": "an identity for each",
+      "start": 12.194,
+      "end": 13.182
+    },
+    {
+      "id": "p15",
+      "text": "agent and a record",
+      "start": 13.182,
+      "end": 14.196
+    },
+    {
+      "id": "p16",
+      "text": "of what each one touched.",
+      "start": 14.196,
+      "end": 15.945
+    },
+    {
+      "id": "p17",
+      "text": "These items have",
+      "start": 15.945,
+      "end": 16.564
+    },
+    {
+      "id": "p18",
+      "text": "sat on roadmaps",
+      "start": 16.564,
+      "end": 17.478
+    },
+    {
+      "id": "p19",
+      "text": "for years",
+      "start": 17.478,
+      "end": 17.982
+    },
+    {
+      "id": "p20",
+      "text": "and lost out",
+      "start": 17.982,
+      "end": 18.503
+    },
+    {
+      "id": "p21",
+      "text": "to feature work.",
+      "start": 18.503,
+      "end": 19.975
+    },
+    {
+      "id": "p22",
+      "text": "Without them",
+      "start": 19.975,
+      "end": 20.437
+    },
+    {
+      "id": "p23",
+      "text": "you cannot let",
+      "start": 20.437,
+      "end": 21.026
+    },
+    {
+      "id": "p24",
+      "text": "agents work alone,",
+      "start": 21.026,
+      "end": 22.271
+    },
+    {
+      "id": "p25",
+      "text": "so the investment",
+      "start": 22.271,
+      "end": 23.01
+    },
+    {
+      "id": "p26",
+      "text": "now has",
+      "start": 23.01,
+      "end": 23.453
+    },
+    {
+      "id": "p27",
+      "text": "a payoff you",
+      "start": 23.453,
+      "end": 23.971
+    },
+    {
+      "id": "p28",
+      "text": "can point to.",
+      "start": 23.971,
+      "end": 25.296
+    }
+  ]
+}

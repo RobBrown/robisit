@@ -1,0 +1,166 @@
+{
+  "cardId": "unread",
+  "hash": "e1c3a531a3ac1a8c70a7e48fffd7acb7072b7929c476ccbc735085a9985d669c",
+  "voice": "en-US-Casual-K",
+  "segmentation": "v1",
+  "audio": "/assets/narration/fix-your-deployment-pipeline/unread.mp3",
+  "duration": 27.864,
+  "phrases": [
+    {
+      "id": "p0",
+      "text": "Your pipeline runs",
+      "start": 0.081,
+      "end": 0.93
+    },
+    {
+      "id": "p1",
+      "text": "code nobody has read.",
+      "start": 0.93,
+      "end": 2.667
+    },
+    {
+      "id": "p2",
+      "text": "A build pipeline",
+      "start": 2.667,
+      "end": 3.454
+    },
+    {
+      "id": "p3",
+      "text": "runs a change",
+      "start": 3.454,
+      "end": 4.139
+    },
+    {
+      "id": "p4",
+      "text": "before any",
+      "start": 4.139,
+      "end": 4.616
+    },
+    {
+      "id": "p5",
+      "text": "person approves it.",
+      "start": 4.616,
+      "end": 6.264
+    },
+    {
+      "id": "p6",
+      "text": "That was fine",
+      "start": 6.264,
+      "end": 6.884
+    },
+    {
+      "id": "p7",
+      "text": "when a trusted",
+      "start": 6.884,
+      "end": 7.487
+    },
+    {
+      "id": "p8",
+      "text": "colleague wrote every change.",
+      "start": 7.487,
+      "end": 9.2
+    },
+    {
+      "id": "p9",
+      "text": "With agents,",
+      "start": 9.2,
+      "end": 10.17
+    },
+    {
+      "id": "p10",
+      "text": "the first thing",
+      "start": 10.17,
+      "end": 10.75
+    },
+    {
+      "id": "p11",
+      "text": "to examine new",
+      "start": 10.75,
+      "end": 11.437
+    },
+    {
+      "id": "p12",
+      "text": "code is the machine",
+      "start": 11.437,
+      "end": 12.428
+    },
+    {
+      "id": "p13",
+      "text": "that runs it.",
+      "start": 12.428,
+      "end": 13.779
+    },
+    {
+      "id": "p14",
+      "text": "If that machine",
+      "start": 13.779,
+      "end": 14.431
+    },
+    {
+      "id": "p15",
+      "text": "holds production secrets,",
+      "start": 14.431,
+      "end": 15.992
+    },
+    {
+      "id": "p16",
+      "text": "an unread change",
+      "start": 15.992,
+      "end": 16.832
+    },
+    {
+      "id": "p17",
+      "text": "can reach them.",
+      "start": 16.832,
+      "end": 18.231
+    },
+    {
+      "id": "p18",
+      "text": "Open source projects solved",
+      "start": 18.231,
+      "end": 19.543
+    },
+    {
+      "id": "p19",
+      "text": "this years ago.",
+      "start": 19.543,
+      "end": 20.669
+    },
+    {
+      "id": "p20",
+      "text": "They never let",
+      "start": 20.669,
+      "end": 21.254
+    },
+    {
+      "id": "p21",
+      "text": "an unreviewed contribution run",
+      "start": 21.254,
+      "end": 22.882
+    },
+    {
+      "id": "p22",
+      "text": "where secrets live.",
+      "start": 22.882,
+      "end": 24.347
+    },
+    {
+      "id": "p23",
+      "text": "Treat every unmerged change",
+      "start": 24.347,
+      "end": 25.731
+    },
+    {
+      "id": "p24",
+      "text": "the same way,",
+      "start": 25.731,
+      "end": 26.687
+    },
+    {
+      "id": "p25",
+      "text": "whoever wrote it.",
+      "start": 26.687,
+      "end": 27.864
+    }
+  ]
+}

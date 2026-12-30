@@ -1,0 +1,142 @@
+{
+  "cardId": "start",
+  "hash": "e08341553109508ff878db7c27b518b9067b432d397780ab0eb72264eb91d9f5",
+  "voice": "en-US-Casual-K",
+  "segmentation": "v1",
+  "audio": "/assets/narration/fix-your-deployment-pipeline/start.mp3",
+  "duration": 27.144,
+  "phrases": [
+    {
+      "id": "p0",
+      "text": "Start with permissions,",
+      "start": 0.064,
+      "end": 1.415
+    },
+    {
+      "id": "p1",
+      "text": "then one team.",
+      "start": 1.415,
+      "end": 2.793
+    },
+    {
+      "id": "p2",
+      "text": "Before buying anything,",
+      "start": 2.793,
+      "end": 4.205
+    },
+    {
+      "id": "p3",
+      "text": "make sure unmerged code",
+      "start": 4.205,
+      "end": 5.376
+    },
+    {
+      "id": "p4",
+      "text": "cannot reach production secrets",
+      "start": 5.376,
+      "end": 6.805
+    },
+    {
+      "id": "p5",
+      "text": "on the setup you have.",
+      "start": 6.805,
+      "end": 8.436
+    },
+    {
+      "id": "p6",
+      "text": "It costs little",
+      "start": 8.436,
+      "end": 9.318
+    },
+    {
+      "id": "p7",
+      "text": "and removes",
+      "start": 9.318,
+      "end": 9.833
+    },
+    {
+      "id": "p8",
+      "text": "the biggest risk.",
+      "start": 9.833,
+      "end": 11.051
+    },
+    {
+      "id": "p9",
+      "text": "Then move one",
+      "start": 11.051,
+      "end": 11.694
+    },
+    {
+      "id": "p10",
+      "text": "repository's heavy jobs",
+      "start": 11.694,
+      "end": 13.179
+    },
+    {
+      "id": "p11",
+      "text": "to a sandbox pool.",
+      "start": 13.179,
+      "end": 14.619
+    },
+    {
+      "id": "p12",
+      "text": "Extend to the",
+      "start": 14.619,
+      "end": 15.187
+    },
+    {
+      "id": "p13",
+      "text": "team's other repositories.",
+      "start": 15.187,
+      "end": 17.04
+    },
+    {
+      "id": "p14",
+      "text": "Add the release pool last.",
+      "start": 17.04,
+      "end": 18.71
+    },
+    {
+      "id": "p15",
+      "text": "One team will meet",
+      "start": 18.71,
+      "end": 19.501
+    },
+    {
+      "id": "p16",
+      "text": "most of the problems",
+      "start": 19.501,
+      "end": 20.33
+    },
+    {
+      "id": "p17",
+      "text": "a company-wide rollout would,",
+      "start": 20.33,
+      "end": 22.142
+    },
+    {
+      "id": "p18",
+      "text": "and it can",
+      "start": 22.142,
+      "end": 22.598
+    },
+    {
+      "id": "p19",
+      "text": "solve them quickly.",
+      "start": 22.598,
+      "end": 24.163
+    },
+    {
+      "id": "p20",
+      "text": "Keep hosted machines available",
+      "start": 24.163,
+      "end": 25.64
+    },
+    {
+      "id": "p21",
+      "text": "as the fallback throughout.",
+      "start": 25.64,
+      "end": 27.144
+    }
+  ]
+}

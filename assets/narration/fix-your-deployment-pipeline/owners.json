@@ -1,0 +1,166 @@
+{
+  "cardId": "owners",
+  "hash": "efa6e6da30c809c00a4ecf4c347a7083edf384374881642fb7b8ab01ab226ed0",
+  "voice": "en-US-Casual-K",
+  "segmentation": "v1",
+  "audio": "/assets/narration/fix-your-deployment-pipeline/owners.mp3",
+  "duration": 26.76,
+  "phrases": [
+    {
+      "id": "p0",
+      "text": "An agent that can edit",
+      "start": 0.077,
+      "end": 0.975
+    },
+    {
+      "id": "p1",
+      "text": "the pipeline can approve itself.",
+      "start": 0.975,
+      "end": 2.878
+    },
+    {
+      "id": "p2",
+      "text": "The files that define",
+      "start": 2.878,
+      "end": 3.814
+    },
+    {
+      "id": "p3",
+      "text": "your pipeline decide which machines",
+      "start": 3.814,
+      "end": 5.456
+    },
+    {
+      "id": "p4",
+      "text": "a change runs on.",
+      "start": 5.456,
+      "end": 7.12
+    },
+    {
+      "id": "p5",
+      "text": "If an agent",
+      "start": 7.12,
+      "end": 7.653
+    },
+    {
+      "id": "p6",
+      "text": "can edit them,",
+      "start": 7.653,
+      "end": 8.465
+    },
+    {
+      "id": "p7",
+      "text": "it can route",
+      "start": 8.465,
+      "end": 8.875
+    },
+    {
+      "id": "p8",
+      "text": "its own work",
+      "start": 8.875,
+      "end": 9.442
+    },
+    {
+      "id": "p9",
+      "text": "to the release pool.",
+      "start": 9.442,
+      "end": 11.069
+    },
+    {
+      "id": "p10",
+      "text": "Give those files",
+      "start": 11.069,
+      "end": 11.854
+    },
+    {
+      "id": "p11",
+      "text": "named human owners",
+      "start": 11.854,
+      "end": 12.86
+    },
+    {
+      "id": "p12",
+      "text": "and require",
+      "start": 12.86,
+      "end": 13.449
+    },
+    {
+      "id": "p13",
+      "text": "an owner's approval",
+      "start": 13.449,
+      "end": 14.293
+    },
+    {
+      "id": "p14",
+      "text": "for any change.",
+      "start": 14.293,
+      "end": 15.997
+    },
+    {
+      "id": "p15",
+      "text": "Apply the same",
+      "start": 15.997,
+      "end": 16.678
+    },
+    {
+      "id": "p16",
+      "text": "rule to approvals,",
+      "start": 16.678,
+      "end": 18.161
+    },
+    {
+      "id": "p17",
+      "text": "so no agent approves",
+      "start": 18.161,
+      "end": 19.236
+    },
+    {
+      "id": "p18",
+      "text": "its own change.",
+      "start": 19.236,
+      "end": 20.762
+    },
+    {
+      "id": "p19",
+      "text": "This is",
+      "start": 20.762,
+      "end": 21.045
+    },
+    {
+      "id": "p20",
+      "text": "a small setting",
+      "start": 21.045,
+      "end": 21.818
+    },
+    {
+      "id": "p21",
+      "text": "in most tools,",
+      "start": 21.818,
+      "end": 23.268
+    },
+    {
+      "id": "p22",
+      "text": "and it is",
+      "start": 23.268,
+      "end": 23.746
+    },
+    {
+      "id": "p23",
+      "text": "the one that keeps",
+      "start": 23.746,
+      "end": 24.38
+    },
+    {
+      "id": "p24",
+      "text": "the two pools",
+      "start": 24.38,
+      "end": 24.976
+    },
+    {
+      "id": "p25",
+      "text": "separate in practice.",
+      "start": 24.976,
+      "end": 26.76
+    }
+  ]
+}
