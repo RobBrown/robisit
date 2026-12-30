@@ -3,7 +3,7 @@ layout: article
 title: "Before You Give Agents More Autonomy, Fix Your Deployment Pipeline"
 date: 2026-12-29
 description: "Agents can only work alone if your pipeline can check their work. How to split build machines into a sandbox and a gate, and where to start."
-og_image: ""
+og_image: "/images/deployment-pipeline.png"
 linkedin_post: "https://lnkd.in/p/gjRVjxMf"
 featured: false
 views: 0
