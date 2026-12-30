@@ -1,160 +1,166 @@
 {
   "cardId": "verify",
-  "hash": "04d6f565481db9435e306555bc11ada9439739db3c2fdf777e30d5be5166c366",
+  "hash": "d425ea2235ad742ea0b4a02ecd4e1b7e6a56177bae863edbff3209c473a3a93b",
   "voice": "en-US-Casual-K",
   "segmentation": "v1",
   "audio": "/assets/narration/fix-your-deployment-pipeline/verify.mp3",
-  "duration": 30.312,
+  "duration": 23.208,
   "phrases": [
     {
       "id": "p0",
       "text": "Writing code got cheap.",
       "start": 0.094,
-      "end": 1.506
+      "end": 1.504
     },
     {
       "id": "p1",
       "text": "Checking it didn't.",
-      "start": 1.506,
-      "end": 2.691
+      "start": 1.504,
+      "end": 2.73
     },
     {
       "id": "p2",
-      "text": "Agents produce working",
-      "start": 2.691,
-      "end": 3.731
+      "text": "An agent can hand",
+      "start": 2.73,
+      "end": 3.491
     },
     {
       "id": "p3",
-      "text": "changes in minutes,",
-      "start": 3.731,
-      "end": 5.104
+      "text": "you a working change",
+      "start": 3.491,
+      "end": 4.434
     },
     {
       "id": "p4",
-      "text": "all day.",
-      "start": 5.104,
-      "end": 6.396
+      "text": "in a few minutes,",
+      "start": 4.434,
+      "end": 5.679
     },
     {
       "id": "p5",
-      "text": "Your engineers cannot",
-      "start": 6.396,
-      "end": 7.467
+      "text": "and another one",
+      "start": 5.679,
+      "end": 6.349
     },
     {
       "id": "p6",
-      "text": "carefully read that many,",
-      "start": 7.467,
-      "end": 9.032
+      "text": "a few minutes",
+      "start": 6.349,
+      "end": 6.853
     },
     {
       "id": "p7",
-      "text": "so trust has",
-      "start": 9.032,
-      "end": 9.866
+      "text": "after that.",
+      "start": 6.853,
+      "end": 8.17
     },
     {
       "id": "p8",
-      "text": "to come from evidence.",
-      "start": 9.866,
-      "end": 11.575
+      "text": "Reading one carefully",
+      "start": 8.17,
+      "end": 9.187
     },
     {
       "id": "p9",
-      "text": "Tests, previews",
-      "start": 11.575,
-      "end": 13.077
+      "text": "takes a person",
+      "start": 9.187,
+      "end": 9.824
     },
     {
       "id": "p10",
-      "text": "against realistic data",
-      "start": 13.077,
-      "end": 14.296
+      "text": "about as long",
+      "start": 9.824,
+      "end": 10.353
     },
     {
       "id": "p11",
-      "text": "and automated review",
-      "start": 14.296,
-      "end": 15.435
+      "text": "as it always has.",
+      "start": 10.353,
+      "end": 12.094
     },
     {
       "id": "p12",
-      "text": "all produce that evidence,",
-      "start": 15.435,
-      "end": 17.14
+      "text": "Agents didn't speed",
+      "start": 12.094,
+      "end": 13.008
     },
     {
       "id": "p13",
-      "text": "and all",
-      "start": 17.14,
-      "end": 17.574
+      "text": "that part",
+      "start": 13.008,
+      "end": 13.379
     },
     {
       "id": "p14",
-      "text": "of it runs",
-      "start": 17.574,
-      "end": 18.005
+      "text": "up at all.",
+      "start": 13.379,
+      "end": 14.309
     },
     {
       "id": "p15",
-      "text": "in your pipeline.",
-      "start": 18.005,
-      "end": 19.548
+      "text": "Your engineers haven't slowed down.",
+      "start": 14.309,
+      "end": 16.199
     },
     {
       "id": "p16",
-      "text": "You can give agents",
-      "start": 19.548,
-      "end": 20.394
+      "text": "They just",
+      "start": 16.199,
+      "end": 16.516
     },
     {
       "id": "p17",
-      "text": "as much independence",
-      "start": 20.394,
-      "end": 21.263
+      "text": "have far more",
+      "start": 16.516,
+      "end": 17.102
     },
     {
       "id": "p18",
-      "text": "as your pipeline",
-      "start": 21.263,
-      "end": 21.952
+      "text": "to read than",
+      "start": 17.102,
+      "end": 17.595
     },
     {
       "id": "p19",
-      "text": "can check,",
-      "start": 21.952,
-      "end": 23.073
+      "text": "they used to.",
+      "start": 17.595,
+      "end": 18.648
     },
     {
       "id": "p20",
-      "text": "and no more.",
-      "start": 23.073,
-      "end": 24.527
+      "text": "Writing the code",
+      "start": 18.648,
+      "end": 19.307
     },
     {
       "id": "p21",
-      "text": "If the pipeline is slow,",
-      "start": 24.527,
-      "end": 26.178
+      "text": "used to be",
+      "start": 19.307,
+      "end": 19.666
     },
     {
       "id": "p22",
-      "text": "costly or easy to fool,",
-      "start": 26.178,
-      "end": 28.147
+      "text": "the slow part.",
+      "start": 19.666,
+      "end": 20.71
     },
     {
       "id": "p23",
-      "text": "a person stays",
-      "start": 28.147,
-      "end": 28.948
+      "text": "These days",
+      "start": 20.71,
+      "end": 21.224
     },
     {
       "id": "p24",
-      "text": "in every loop.",
-      "start": 28.948,
-      "end": 30.312
+      "text": "it's deciding whether",
+      "start": 21.224,
+      "end": 22.126
+    },
+    {
+      "id": "p25",
+      "text": "you trust it.",
+      "start": 22.126,
+      "end": 23.208
     }
   ]
 }

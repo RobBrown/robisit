@@ -1,142 +1,190 @@
 {
   "cardId": "start",
-  "hash": "e08341553109508ff878db7c27b518b9067b432d397780ab0eb72264eb91d9f5",
+  "hash": "95ba0dc1a023ed642290a92c33078f27e0cf73c3eea5ebd10dda34e3029d873a",
   "voice": "en-US-Casual-K",
   "segmentation": "v1",
   "audio": "/assets/narration/fix-your-deployment-pipeline/start.mp3",
-  "duration": 27.144,
+  "duration": 28.896,
   "phrases": [
     {
       "id": "p0",
       "text": "Start with permissions,",
       "start": 0.064,
-      "end": 1.415
+      "end": 1.417
     },
     {
       "id": "p1",
       "text": "then one team.",
-      "start": 1.415,
-      "end": 2.793
+      "start": 1.417,
+      "end": 2.753
     },
     {
       "id": "p2",
-      "text": "Before buying anything,",
-      "start": 2.793,
-      "end": 4.205
+      "text": "The first step",
+      "start": 2.753,
+      "end": 3.337
     },
     {
       "id": "p3",
-      "text": "make sure unmerged code",
-      "start": 4.205,
-      "end": 5.376
+      "text": "is nearly free.",
+      "start": 3.337,
+      "end": 4.937
     },
     {
       "id": "p4",
-      "text": "cannot reach production secrets",
-      "start": 5.376,
-      "end": 6.805
+      "text": "Find out whether",
+      "start": 4.937,
+      "end": 5.633
     },
     {
       "id": "p5",
-      "text": "on the setup you have.",
-      "start": 6.805,
-      "end": 8.436
+      "text": "a change",
+      "start": 5.633,
+      "end": 6.127
     },
     {
       "id": "p6",
-      "text": "It costs little",
-      "start": 8.436,
-      "end": 9.318
+      "text": "that hasn't been",
+      "start": 6.127,
+      "end": 6.689
     },
     {
       "id": "p7",
-      "text": "and removes",
-      "start": 9.318,
-      "end": 9.833
+      "text": "merged can reach",
+      "start": 6.689,
+      "end": 7.666
     },
     {
       "id": "p8",
-      "text": "the biggest risk.",
-      "start": 9.833,
-      "end": 11.051
+      "text": "your production secrets today.",
+      "start": 7.666,
+      "end": 9.698
     },
     {
       "id": "p9",
-      "text": "Then move one",
-      "start": 11.051,
-      "end": 11.694
+      "text": "In plenty",
+      "start": 9.698,
+      "end": 10.183
     },
     {
       "id": "p10",
-      "text": "repository's heavy jobs",
-      "start": 11.694,
-      "end": 13.179
+      "text": "of setups it can,",
+      "start": 10.183,
+      "end": 11.633
     },
     {
       "id": "p11",
-      "text": "to a sandbox pool.",
-      "start": 13.179,
-      "end": 14.619
+      "text": "and closing",
+      "start": 11.633,
+      "end": 12.369
     },
     {
       "id": "p12",
-      "text": "Extend to the",
-      "start": 14.619,
-      "end": 15.187
+      "text": "that off is",
+      "start": 12.369,
+      "end": 12.827
     },
     {
       "id": "p13",
-      "text": "team's other repositories.",
-      "start": 15.187,
-      "end": 17.04
+      "text": "a settings change.",
+      "start": 12.827,
+      "end": 14.44
     },
     {
       "id": "p14",
-      "text": "Add the release pool last.",
-      "start": 17.04,
-      "end": 18.71
+      "text": "I'd do it",
+      "start": 14.44,
+      "end": 14.822
     },
     {
       "id": "p15",
-      "text": "One team will meet",
-      "start": 18.71,
-      "end": 19.501
+      "text": "before anyone",
+      "start": 14.822,
+      "end": 15.425
     },
     {
       "id": "p16",
-      "text": "most of the problems",
-      "start": 19.501,
-      "end": 20.33
+      "text": "starts pricing infrastructure.",
+      "start": 15.425,
+      "end": 17.571
     },
     {
       "id": "p17",
-      "text": "a company-wide rollout would,",
-      "start": 20.33,
-      "end": 22.142
+      "text": "After that,",
+      "start": 17.571,
+      "end": 18.585
     },
     {
       "id": "p18",
-      "text": "and it can",
-      "start": 22.142,
-      "end": 22.598
+      "text": "pick one team",
+      "start": 18.585,
+      "end": 19.346
     },
     {
       "id": "p19",
-      "text": "solve them quickly.",
-      "start": 22.598,
-      "end": 24.163
+      "text": "and move",
+      "start": 19.346,
+      "end": 19.648
     },
     {
       "id": "p20",
-      "text": "Keep hosted machines available",
-      "start": 24.163,
-      "end": 25.64
+      "text": "its heaviest jobs",
+      "start": 19.648,
+      "end": 20.655
     },
     {
       "id": "p21",
-      "text": "as the fallback throughout.",
-      "start": 25.64,
-      "end": 27.144
+      "text": "into a sandbox.",
+      "start": 20.655,
+      "end": 22.377
+    },
+    {
+      "id": "p22",
+      "text": "One team will",
+      "start": 22.377,
+      "end": 23.009
+    },
+    {
+      "id": "p23",
+      "text": "run into most",
+      "start": 23.009,
+      "end": 23.652
+    },
+    {
+      "id": "p24",
+      "text": "of the problems,",
+      "start": 23.652,
+      "end": 24.657
+    },
+    {
+      "id": "p25",
+      "text": "and it",
+      "start": 24.657,
+      "end": 24.922
+    },
+    {
+      "id": "p26",
+      "text": "can fix them",
+      "start": 24.922,
+      "end": 25.493
+    },
+    {
+      "id": "p27",
+      "text": "without a committee.",
+      "start": 25.493,
+      "end": 27.029
+    },
+    {
+      "id": "p28",
+      "text": "You can always add",
+      "start": 27.029,
+      "end": 27.691
+    },
+    {
+      "id": "p29",
+      "text": "the committee later.",
+      "start": 27.691,
+      "end": 28.896
     }
   ]
 }

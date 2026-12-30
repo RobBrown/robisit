@@ -1,184 +1,196 @@
 {
   "cardId": "modernize",
-  "hash": "b201911eb07eba699d16f4c7f0e97c28af007c8cfca1f6ea6819255cb9b7c541",
+  "hash": "2ccc44486e9652f115b092428da3458c99e404eb2a7b925e292e5caa8d124eaa",
   "voice": "en-US-Casual-K",
   "segmentation": "v1",
   "audio": "/assets/narration/fix-your-deployment-pipeline/modernize.mp3",
-  "duration": 25.296,
+  "duration": 27.6,
   "phrases": [
     {
       "id": "p0",
       "text": "Your pipeline was",
-      "start": 0.093,
-      "end": 0.813
+      "start": 0.073,
+      "end": 0.79
     },
     {
       "id": "p1",
       "text": "built for people.",
-      "start": 0.813,
-      "end": 2.014
+      "start": 0.79,
+      "end": 1.98
     },
     {
       "id": "p2",
-      "text": "Most pipelines assume",
-      "start": 2.014,
-      "end": 2.955
+      "text": "Your pipeline assumes",
+      "start": 1.98,
+      "end": 2.983
     },
     {
       "id": "p3",
-      "text": "a person pushes",
-      "start": 2.955,
-      "end": 3.703
+      "text": "the people writing",
+      "start": 2.983,
+      "end": 3.613
     },
     {
       "id": "p4",
-      "text": "code a few",
-      "start": 3.703,
-      "end": 4.195
+      "text": "code go home",
+      "start": 3.613,
+      "end": 4.209
     },
     {
       "id": "p5",
-      "text": "times a day",
-      "start": 4.195,
-      "end": 4.86
+      "text": "at night.",
+      "start": 4.209,
+      "end": 5.331
     },
     {
       "id": "p6",
-      "text": "and a colleague",
-      "start": 4.86,
-      "end": 5.468
+      "text": "It expects a handful",
+      "start": 5.331,
+      "end": 6.358
     },
     {
       "id": "p7",
-      "text": "reads it.",
-      "start": 5.468,
-      "end": 6.643
+      "text": "of changes a day,",
+      "start": 6.358,
+      "end": 7.778
     },
     {
       "id": "p8",
-      "text": "A team",
-      "start": 6.643,
-      "end": 7.014
+      "text": "each from someone",
+      "start": 7.778,
+      "end": 8.482
     },
     {
       "id": "p9",
-      "text": "with agents needs",
-      "start": 7.014,
-      "end": 7.787
+      "text": "with a badge,",
+      "start": 8.482,
+      "end": 9.547
     },
     {
       "id": "p10",
-      "text": "a fresh environment",
-      "start": 7.787,
-      "end": 8.66
+      "text": "each read by",
+      "start": 9.547,
+      "end": 10.123
     },
     {
       "id": "p11",
-      "text": "for every change,",
-      "start": 8.66,
-      "end": 9.974
+      "text": "a teammate before lunch.",
+      "start": 10.123,
+      "end": 12.035
     },
     {
       "id": "p12",
-      "text": "test data that behaves",
-      "start": 9.974,
-      "end": 10.992
+      "text": "Agents don't work like that.",
+      "start": 12.035,
+      "end": 13.625
     },
     {
       "id": "p13",
-      "text": "like production,",
-      "start": 10.992,
-      "end": 12.194
+      "text": "One of them",
+      "start": 13.625,
+      "end": 13.999
     },
     {
       "id": "p14",
-      "text": "an identity for each",
-      "start": 12.194,
-      "end": 13.182
+      "text": "can open",
+      "start": 13.999,
+      "end": 14.352
     },
     {
       "id": "p15",
-      "text": "agent and a record",
-      "start": 13.182,
-      "end": 14.196
+      "text": "a dozen changes",
+      "start": 14.352,
+      "end": 15.181
     },
     {
       "id": "p16",
-      "text": "of what each one touched.",
-      "start": 14.196,
-      "end": 15.945
+      "text": "while you're sitting",
+      "start": 15.181,
+      "end": 15.842
     },
     {
       "id": "p17",
-      "text": "These items have",
-      "start": 15.945,
-      "end": 16.564
+      "text": "in a single meeting,",
+      "start": 15.842,
+      "end": 17.173
     },
     {
       "id": "p18",
-      "text": "sat on roadmaps",
-      "start": 16.564,
-      "end": 17.478
+      "text": "and it'll do",
+      "start": 17.173,
+      "end": 17.718
     },
     {
       "id": "p19",
-      "text": "for years",
-      "start": 17.478,
-      "end": 17.982
+      "text": "the same",
+      "start": 17.718,
+      "end": 18.005
     },
     {
       "id": "p20",
-      "text": "and lost out",
-      "start": 17.982,
-      "end": 18.503
+      "text": "at 3 a.m.",
+      "start": 18.005,
+      "end": 18.55
     },
     {
       "id": "p21",
-      "text": "to feature work.",
-      "start": 18.503,
-      "end": 19.975
+      "text": "on a Sunday.",
+      "start": 18.55,
+      "end": 19.909
     },
     {
       "id": "p22",
-      "text": "Without them",
-      "start": 19.975,
-      "end": 20.437
+      "text": "None of this makes",
+      "start": 19.909,
+      "end": 20.634
     },
     {
       "id": "p23",
-      "text": "you cannot let",
-      "start": 20.437,
-      "end": 21.026
+      "text": "your pipeline bad.",
+      "start": 20.634,
+      "end": 21.927
     },
     {
       "id": "p24",
-      "text": "agents work alone,",
-      "start": 21.026,
-      "end": 22.271
+      "text": "It was built",
+      "start": 21.927,
+      "end": 22.399
     },
     {
       "id": "p25",
-      "text": "so the investment",
-      "start": 22.271,
-      "end": 23.01
+      "text": "for a workforce",
+      "start": 22.399,
+      "end": 23.197
     },
     {
       "id": "p26",
-      "text": "now has",
-      "start": 23.01,
-      "end": 23.453
+      "text": "that took weekends,",
+      "start": 23.197,
+      "end": 24.473
     },
     {
       "id": "p27",
-      "text": "a payoff you",
-      "start": 23.453,
-      "end": 23.971
+      "text": "and it needs",
+      "start": 24.473,
+      "end": 25.024
     },
     {
       "id": "p28",
-      "text": "can point to.",
-      "start": 23.971,
-      "end": 25.296
+      "text": "to learn who's",
+      "start": 25.024,
+      "end": 25.646
+    },
+    {
+      "id": "p29",
+      "text": "who among",
+      "start": 25.646,
+      "end": 26.031
+    },
+    {
+      "id": "p30",
+      "text": "the new arrivals.",
+      "start": 26.031,
+      "end": 27.6
     }
   ]
 }

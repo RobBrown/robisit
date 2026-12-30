@@ -1,148 +1,178 @@
 {
   "cardId": "sandbox",
-  "hash": "3f0282e93ef17c05e48baaa6f90782b84c196c766e2c3d7a547c3d47e47082bb",
+  "hash": "a08d81e6bb23be3ef0914859495959c47e1d8bae52d9b9b5f15df135f49a85d4",
   "voice": "en-US-Casual-K",
   "segmentation": "v1",
   "audio": "/assets/narration/fix-your-deployment-pipeline/sandbox.mp3",
-  "duration": 24.96,
+  "duration": 26.808,
   "phrases": [
     {
       "id": "p0",
       "text": "A firm boundary",
-      "start": 0.089,
-      "end": 0.871
+      "start": 0.088,
+      "end": 0.867
     },
     {
       "id": "p1",
       "text": "lets agents work unsupervised.",
-      "start": 0.871,
-      "end": 3.025
+      "start": 0.867,
+      "end": 2.987
     },
     {
       "id": "p2",
-      "text": "When the sandbox",
-      "start": 3.025,
-      "end": 3.805
+      "text": "We fence playgrounds",
+      "start": 2.987,
+      "end": 3.888
     },
     {
       "id": "p3",
-      "text": "cannot touch production,",
-      "start": 3.805,
-      "end": 5.343
+      "text": "so nobody has",
+      "start": 3.888,
+      "end": 4.604
     },
     {
       "id": "p4",
-      "text": "you no longer need",
-      "start": 5.343,
-      "end": 6.123
+      "text": "to hover.",
+      "start": 4.604,
+      "end": 5.82
     },
     {
       "id": "p5",
-      "text": "to watch what",
-      "start": 6.123,
-      "end": 6.61
+      "text": "I think",
+      "start": 5.82,
+      "end": 6.066
     },
     {
       "id": "p6",
-      "text": "happens inside it.",
-      "start": 6.61,
-      "end": 8.231
+      "text": "about agent sandboxes",
+      "start": 6.066,
+      "end": 7.175
     },
     {
       "id": "p7",
-      "text": "Agents can install packages,",
-      "start": 8.231,
-      "end": 10.067
+      "text": "the same way.",
+      "start": 7.175,
+      "end": 8.162
     },
     {
       "id": "p8",
-      "text": "break things",
-      "start": 10.067,
-      "end": 10.641
+      "text": "If the sandbox",
+      "start": 8.162,
+      "end": 8.905
     },
     {
       "id": "p9",
-      "text": "and try again",
-      "start": 10.641,
-      "end": 11.248
+      "text": "can't reach production,",
+      "start": 8.905,
+      "end": 10.254
     },
     {
       "id": "p10",
-      "text": "without asking anyone.",
-      "start": 11.248,
-      "end": 13.018
+      "text": "I care",
+      "start": 10.254,
+      "end": 10.594
     },
     {
       "id": "p11",
-      "text": "The limit",
-      "start": 13.018,
-      "end": 13.377
+      "text": "a lot less",
+      "start": 10.594,
+      "end": 11.123
     },
     {
       "id": "p12",
-      "text": "around the sandbox",
-      "start": 13.377,
-      "end": 14.272
+      "text": "about what an agent",
+      "start": 11.123,
+      "end": 11.873
     },
     {
       "id": "p13",
-      "text": "is what makes",
-      "start": 14.272,
-      "end": 14.761
+      "text": "does in there.",
+      "start": 11.873,
+      "end": 13.204
     },
     {
       "id": "p14",
-      "text": "that freedom safe.",
-      "start": 14.761,
-      "end": 16.075
+      "text": "It can install",
+      "start": 13.204,
+      "end": 13.844
     },
     {
       "id": "p15",
-      "text": "Your people stop",
-      "start": 16.075,
-      "end": 16.808
+      "text": "the wrong thing,",
+      "start": 13.844,
+      "end": 14.856
     },
     {
       "id": "p16",
-      "text": "reading every change",
-      "start": 16.808,
-      "end": 17.761
+      "text": "break the build",
+      "start": 14.856,
+      "end": 15.446
     },
     {
       "id": "p17",
-      "text": "and start looking",
-      "start": 17.761,
-      "end": 18.361
+      "text": "and try again",
+      "start": 15.446,
+      "end": 16.112
     },
     {
       "id": "p18",
-      "text": "after the gate",
-      "start": 18.361,
-      "end": 18.959
+      "text": "nine times while everyone's",
+      "start": 16.112,
+      "end": 17.228
     },
     {
       "id": "p19",
-      "text": "between the two pools.",
-      "start": 18.959,
-      "end": 20.787
+      "text": "at lunch.",
+      "start": 17.228,
+      "end": 18.46
     },
     {
       "id": "p20",
-      "text": "You earn the ability",
-      "start": 20.787,
-      "end": 21.671
+      "text": "The worst case is",
+      "start": 18.46,
+      "end": 19.198
     },
     {
       "id": "p21",
-      "text": "to grant autonomy by building",
-      "start": 21.671,
-      "end": 23.111
+      "text": "a mess I delete.",
+      "start": 19.198,
+      "end": 20.418
     },
     {
       "id": "p22",
-      "text": "a boundary you trust.",
-      "start": 23.111,
-      "end": 24.96
+      "text": "Without the fence,",
+      "start": 20.418,
+      "end": 21.475
+    },
+    {
+      "id": "p23",
+      "text": "somebody has to stand",
+      "start": 21.475,
+      "end": 22.482
+    },
+    {
+      "id": "p24",
+      "text": "there and watch,",
+      "start": 22.482,
+      "end": 24.05
+    },
+    {
+      "id": "p25",
+      "text": "and that somebody",
+      "start": 24.05,
+      "end": 24.659
+    },
+    {
+      "id": "p26",
+      "text": "is usually",
+      "start": 24.659,
+      "end": 25.143
+    },
+    {
+      "id": "p27",
+      "text": "your best engineer.",
+      "start": 25.143,
+      "end": 26.808
     }
   ]
 }

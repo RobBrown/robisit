@@ -1,8 +1,9 @@
-{% raw %}<span data-phrase="p0">An agent that can edit</span> <span data-phrase="p1">the pipeline can approve itself.</span><!--ic-body--><span data-phrase="p2">The files that define</span> <span data-phrase="p3">your pipeline decide which machines</span>
-<span data-phrase="p4">a change runs on.</span> <span data-phrase="p5">If an agent</span> <span data-phrase="p6">can edit them,</span> <span data-phrase="p7">it can route</span>
-<span data-phrase="p8">its own work</span> <span data-phrase="p9">to the release pool.</span> <span data-phrase="p10">Give those files</span> <span data-phrase="p11">named
-human owners</span> <span data-phrase="p12">and require</span> <span data-phrase="p13">an owner&#39;s approval</span> <span data-phrase="p14">for any
-change.</span> <span data-phrase="p15">Apply the same</span> <span data-phrase="p16">rule to approvals,</span> <span data-phrase="p17">so no agent
-approves</span> <span data-phrase="p18">its own change.</span> <span data-phrase="p19">This is</span> <span data-phrase="p20">a small setting</span> <span data-phrase="p21">in most
-tools,</span> <span data-phrase="p22">and it is</span> <span data-phrase="p23">the one that keeps</span> <span data-phrase="p24">the two pools</span> <span data-phrase="p25">separate
-in practice.</span>{% endraw %}
+{% raw %}<span data-phrase="p0">An agent that can edit</span> <span data-phrase="p1">the pipeline can approve itself.</span><!--ic-body--><span data-phrase="p2">Your pipeline is defined</span> <span data-phrase="p3">in a file.</span> <span data-phrase="p4">That file decides</span>
+<span data-phrase="p5">which machines</span> <span data-phrase="p6">a change runs</span> <span data-phrase="p7">on and what</span> <span data-phrase="p8">it&#39;s allowed to
+touch.</span> <span data-phrase="p9">It usually sits</span> <span data-phrase="p10">in the same repository</span> <span data-phrase="p11">as
+everything else,</span> <span data-phrase="p12">so anything</span> <span data-phrase="p13">that can write</span> <span data-phrase="p14">code can
+rewrite</span> <span data-phrase="p15">the rules too.</span> <span data-phrase="p16">An agent wouldn&#39;t</span> <span data-phrase="p17">need bad
+intentions</span> <span data-phrase="p18">to do it.</span> <span data-phrase="p19">It&#39;d just be</span> <span data-phrase="p20">trying to get</span> <span data-phrase="p21">a failing
+build</span> <span data-phrase="p22">to pass.</span> <span data-phrase="p23">So give that file</span> <span data-phrase="p24">a human owner.</span> <span data-phrase="p25">We don&#39;t</span>
+<span data-phrase="p26">let people mark</span> <span data-phrase="p27">their own homework,</span> <span data-phrase="p28">and I</span> <span data-phrase="p29">see no reason</span> <span data-phrase="p30">to
+make an exception</span> <span data-phrase="p31">for software.</span>{% endraw %}

@@ -1,148 +1,160 @@
 {
   "cardId": "own",
-  "hash": "9a8396e203b736f2c770802c63e0fef5bb92c3fb1ec629c10e8e98302a7e8912",
+  "hash": "28f19d07739e4f928b399aa00c38167a9cad05223640887e4b349d054966fe36",
   "voice": "en-US-Casual-K",
   "segmentation": "v1",
   "audio": "/assets/narration/fix-your-deployment-pipeline/own.mp3",
-  "duration": 31.584,
+  "duration": 27.864,
   "phrases": [
     {
       "id": "p0",
       "text": "Metered checking gets rationed.",
-      "start": 0.132,
-      "end": 1.976
+      "start": 0.13,
+      "end": 1.999
     },
     {
       "id": "p1",
       "text": "A hosted Linux",
-      "start": 1.976,
-      "end": 2.684
+      "start": 1.999,
+      "end": 2.731
     },
     {
       "id": "p2",
       "text": "build minute costs $0.006,",
-      "start": 2.684,
-      "end": 5.756
+      "start": 2.731,
+      "end": 5.789
     },
     {
       "id": "p3",
-      "text": "so $1,000",
-      "start": 5.756,
-      "end": 6.873
+      "text": "which sounds like nothing.",
+      "start": 5.789,
+      "end": 7.466
     },
     {
       "id": "p4",
-      "text": "a month buys",
-      "start": 6.873,
-      "end": 7.475
+      "text": "For a while",
+      "start": 7.466,
+      "end": 8.004
     },
     {
       "id": "p5",
-      "text": "about 2,800 hours.",
-      "start": 7.475,
-      "end": 9.713
+      "text": "it is nothing.",
+      "start": 8.004,
+      "end": 9.132
     },
     {
       "id": "p6",
-      "text": "That runs out",
-      "start": 9.713,
-      "end": 10.274
+      "text": "Then every change kicks",
+      "start": 9.132,
+      "end": 10.071
     },
     {
       "id": "p7",
-      "text": "quickly when every",
-      "start": 10.274,
-      "end": 11.174
+      "text": "off a full test run,",
+      "start": 10.071,
+      "end": 11.671
     },
     {
       "id": "p8",
-      "text": "change triggers tests,",
-      "start": 11.174,
-      "end": 12.739
+      "text": "a preview",
+      "start": 11.671,
+      "end": 12.333
     },
     {
       "id": "p9",
-      "text": "a preview",
-      "start": 12.739,
-      "end": 13.408
+      "text": "and an agent review,",
+      "start": 12.333,
+      "end": 14.034
     },
     {
       "id": "p10",
-      "text": "and an agent review.",
-      "start": 13.408,
-      "end": 15.308
+      "text": "and one day",
+      "start": 14.034,
+      "end": 14.743
     },
     {
       "id": "p11",
-      "text": "When each minute is billed,",
-      "start": 15.308,
-      "end": 16.735
+      "text": "the bill shows",
+      "start": 14.743,
+      "end": 15.283
     },
     {
       "id": "p12",
-      "text": "teams skip checks",
-      "start": 16.735,
-      "end": 17.621
+      "text": "up on a slide.",
+      "start": 15.283,
+      "end": 16.822
     },
     {
       "id": "p13",
-      "text": "to save money.",
-      "start": 17.621,
-      "end": 19.093
+      "text": "Somebody reasonable suggests",
+      "start": 16.822,
+      "end": 18.157
     },
     {
       "id": "p14",
-      "text": "On machines you own,",
-      "start": 19.093,
-      "end": 20.669
+      "text": "running fewer checks.",
+      "start": 18.157,
+      "end": 19.618
     },
     {
       "id": "p15",
-      "text": "the cost is mostly fixed",
-      "start": 20.669,
-      "end": 21.971
+      "text": "And that's how",
+      "start": 19.618,
+      "end": 20.028
     },
     {
       "id": "p16",
-      "text": "and extra checks add little.",
-      "start": 21.971,
-      "end": 23.899
+      "text": "you end up trusting",
+      "start": 20.028,
+      "end": 20.792
     },
     {
       "id": "p17",
-      "text": "They can also sit",
-      "start": 23.899,
-      "end": 24.583
+      "text": "your agents less",
+      "start": 20.792,
+      "end": 21.686
     },
     {
       "id": "p18",
-      "text": "inside your network,",
-      "start": 24.583,
-      "end": 25.727
+      "text": "in order",
+      "start": 21.686,
+      "end": 22.004
     },
     {
       "id": "p19",
-      "text": "next to realistic test data.",
-      "start": 25.727,
-      "end": 27.968
+      "text": "to save money.",
+      "start": 22.004,
+      "end": 23.458
     },
     {
       "id": "p20",
-      "text": "Small teams can start",
-      "start": 27.968,
-      "end": 29.023
+      "text": "People are careful",
+      "start": 23.458,
+      "end": 24.194
     },
     {
       "id": "p21",
-      "text": "on hosted machines",
-      "start": 29.023,
-      "end": 30.033
+      "text": "with anything billed",
+      "start": 24.194,
+      "end": 24.948
     },
     {
       "id": "p22",
-      "text": "with tighter permissions.",
-      "start": 30.033,
-      "end": 31.584
+      "text": "by the minute.",
+      "start": 24.948,
+      "end": 25.873
+    },
+    {
+      "id": "p23",
+      "text": "I'd rather they",
+      "start": 25.873,
+      "end": 26.368
+    },
+    {
+      "id": "p24",
+      "text": "weren't careful with checking.",
+      "start": 26.368,
+      "end": 27.864
     }
   ]
 }

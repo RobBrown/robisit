@@ -1,154 +1,178 @@
 {
   "cardId": "pools",
-  "hash": "e0d15ab5b2f3800e82d0ba778d16ab5d8219b8e732e41a4175c8f87f718d9d82",
+  "hash": "ae35b3de3ae6dd040d38525eb286978f9692489a29269fa51930d800596dd066",
   "voice": "en-US-Casual-K",
   "segmentation": "v1",
   "audio": "/assets/narration/fix-your-deployment-pipeline/pools.mp3",
-  "duration": 27.6,
+  "duration": 25.728,
   "phrases": [
     {
       "id": "p0",
       "text": "Split your build",
-      "start": 0.066,
-      "end": 0.738
+      "start": 0.067,
+      "end": 0.743
     },
     {
       "id": "p1",
       "text": "machines by trust.",
-      "start": 0.738,
-      "end": 2.221
+      "start": 0.743,
+      "end": 2.229
     },
     {
       "id": "p2",
-      "text": "Use two groups",
-      "start": 2.221,
-      "end": 2.926
+      "text": "Most teams sort",
+      "start": 2.229,
+      "end": 2.957
     },
     {
       "id": "p3",
-      "text": "of build machines.",
-      "start": 2.926,
-      "end": 4.501
+      "text": "their build machines",
+      "start": 2.957,
+      "end": 3.733
     },
     {
       "id": "p4",
-      "text": "The first runs",
-      "start": 4.501,
-      "end": 5.146
+      "text": "by size.",
+      "start": 3.733,
+      "end": 5.153
     },
     {
       "id": "p5",
-      "text": "every unmerged change",
-      "start": 5.146,
-      "end": 6.28
+      "text": "Small ones for tests,",
+      "start": 5.153,
+      "end": 6.606
     },
     {
       "id": "p6",
-      "text": "and can reach",
-      "start": 6.28,
-      "end": 6.844
+      "text": "big ones for builds.",
+      "start": 6.606,
+      "end": 7.951
     },
     {
       "id": "p7",
-      "text": "staging at most.",
-      "start": 6.844,
-      "end": 8.591
+      "text": "It's tidy,",
+      "start": 7.951,
+      "end": 9.302
     },
     {
       "id": "p8",
-      "text": "The second runs only approved,",
-      "start": 8.591,
-      "end": 10.423
+      "text": "and it has",
+      "start": 9.302,
+      "end": 9.839
     },
     {
       "id": "p9",
-      "text": "merged code and is",
-      "start": 10.423,
-      "end": 11.387
+      "text": "nothing to do",
+      "start": 9.839,
+      "end": 10.388
     },
     {
       "id": "p10",
-      "text": "the one route",
-      "start": 11.387,
-      "end": 11.9
+      "text": "with safety.",
+      "start": 10.388,
+      "end": 11.383
     },
     {
       "id": "p11",
-      "text": "to production.",
-      "start": 11.9,
-      "end": 13.317
+      "text": "I'd sort them",
+      "start": 11.383,
+      "end": 11.943
     },
     {
       "id": "p12",
-      "text": "Nothing in the first",
-      "start": 13.317,
-      "end": 14.141
+      "text": "by what they're",
+      "start": 11.943,
+      "end": 12.374
     },
     {
       "id": "p13",
-      "text": "group can call the second.",
-      "start": 14.141,
-      "end": 15.595
+      "text": "allowed to reach.",
+      "start": 12.374,
+      "end": 13.571
     },
     {
       "id": "p14",
-      "text": "Most teams split machines",
-      "start": 15.595,
-      "end": 16.894
+      "text": "One group runs",
+      "start": 13.571,
+      "end": 14.378
     },
     {
       "id": "p15",
-      "text": "by job size,",
-      "start": 16.894,
-      "end": 18.301
+      "text": "anything that hasn't",
+      "start": 14.378,
+      "end": 15.196
     },
     {
       "id": "p16",
-      "text": "with fast ones",
-      "start": 18.301,
-      "end": 18.976
+      "text": "been merged",
+      "start": 15.196,
+      "end": 15.822
     },
     {
       "id": "p17",
-      "text": "for tests and large",
-      "start": 18.976,
-      "end": 19.931
+      "text": "and can see",
+      "start": 15.822,
+      "end": 16.271
     },
     {
       "id": "p18",
-      "text": "ones for builds.",
-      "start": 19.931,
-      "end": 21.442
+      "text": "staging at most.",
+      "start": 16.271,
+      "end": 17.951
     },
     {
       "id": "p19",
-      "text": "That saves money",
-      "start": 21.442,
-      "end": 22.267
+      "text": "The other runs",
+      "start": 17.951,
+      "end": 18.562
     },
     {
       "id": "p20",
-      "text": "and leaves",
-      "start": 22.267,
-      "end": 22.741
+      "text": "only approved code",
+      "start": 18.562,
+      "end": 19.599
     },
     {
       "id": "p21",
-      "text": "the exposure unchanged.",
-      "start": 22.741,
-      "end": 24.44
+      "text": "and is the one",
+      "start": 19.599,
+      "end": 20.127
     },
     {
       "id": "p22",
-      "text": "Splitting by trust limits what",
-      "start": 24.44,
-      "end": 25.87
+      "text": "way into production.",
+      "start": 20.127,
+      "end": 21.841
     },
     {
       "id": "p23",
-      "text": "a bad change can damage.",
-      "start": 25.87,
-      "end": 27.6
+      "text": "Then a bad change",
+      "start": 21.841,
+      "end": 22.634
+    },
+    {
+      "id": "p24",
+      "text": "in the first",
+      "start": 22.634,
+      "end": 23.115
+    },
+    {
+      "id": "p25",
+      "text": "group is",
+      "start": 23.115,
+      "end": 23.453
+    },
+    {
+      "id": "p26",
+      "text": "a bad afternoon",
+      "start": 23.453,
+      "end": 24.187
+    },
+    {
+      "id": "p27",
+      "text": "and nothing worse.",
+      "start": 24.187,
+      "end": 25.728
     }
   ]
 }
