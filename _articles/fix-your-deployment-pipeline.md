@@ -12,15 +12,15 @@ cards:
     prompt: "Which of these is closest to your situation?"
     options:
       - id: autonomy
-        label: "We want agents to do more on their own."
+        label: "I want agents to do more on their own."
         order: [verify, sandbox, pools, own, modernize, owners, unread, start]
         anchor: "#checking-the-work-is-now-the-hard-part"
       - id: risk
-        label: "We're worried about what agents can touch."
+        label: "I'm worried about what agents can touch."
         order: [unread, pools, owners, sandbox, verify, modernize, own, start]
         anchor: "#what-happens-without-a-boundary"
       - id: cost
-        label: "Our CI bill keeps climbing."
+        label: "My CI bill keeps climbing."
         order: [own, verify, pools, sandbox, start, modernize, unread, owners]
         anchor: "#why-the-machines-should-be-yours"
   default_order: [verify, unread, pools, sandbox, owners, own, modernize, start]
