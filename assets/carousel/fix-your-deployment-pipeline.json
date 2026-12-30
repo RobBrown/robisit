@@ -1,0 +1,111 @@
+{
+  "slug": "fix-your-deployment-pipeline",
+  "hash": "1349a9eeece7ec8fdca85982204d04e926877b6d1166ae301f7eae8003e82670",
+  "version": "v1",
+  "url": "https://robisit.com/thoughts/fix-your-deployment-pipeline/",
+  "pages": 10,
+  "slides": [
+    {
+      "kind": "cover",
+      "id": null
+    },
+    {
+      "kind": "insight",
+      "id": "verify"
+    },
+    {
+      "kind": "insight",
+      "id": "unread"
+    },
+    {
+      "kind": "insight",
+      "id": "pools"
+    },
+    {
+      "kind": "insight",
+      "id": "sandbox"
+    },
+    {
+      "kind": "insight",
+      "id": "owners"
+    },
+    {
+      "kind": "insight",
+      "id": "own"
+    },
+    {
+      "kind": "insight",
+      "id": "modernize"
+    },
+    {
+      "kind": "insight",
+      "id": "start"
+    },
+    {
+      "kind": "closing",
+      "id": null
+    }
+  ],
+  "fit": [
+    {
+      "slide": 1,
+      "kind": "cover",
+      "body": 32,
+      "title": 68
+    },
+    {
+      "slide": 2,
+      "kind": "insight",
+      "body": 38,
+      "title": 60
+    },
+    {
+      "slide": 3,
+      "kind": "insight",
+      "body": 38,
+      "title": 60
+    },
+    {
+      "slide": 4,
+      "kind": "insight",
+      "body": 38,
+      "title": 60
+    },
+    {
+      "slide": 5,
+      "kind": "insight",
+      "body": 38,
+      "title": 60
+    },
+    {
+      "slide": 6,
+      "kind": "insight",
+      "body": 38,
+      "title": 60
+    },
+    {
+      "slide": 7,
+      "kind": "insight",
+      "body": 38,
+      "title": 60
+    },
+    {
+      "slide": 8,
+      "kind": "insight",
+      "body": 38,
+      "title": 60
+    },
+    {
+      "slide": 9,
+      "kind": "insight",
+      "body": 38,
+      "title": 60
+    },
+    {
+      "slide": 10,
+      "kind": "closing",
+      "body": 36,
+      "title": 54
+    }
+  ]
+}
