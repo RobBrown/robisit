@@ -30,98 +30,99 @@ cards:
     - id: verify
       title: "Writing code got cheap. Checking it didn't."
       body: |
-        Agents produce working changes in minutes, all day. Your
-        engineers cannot carefully read that many, so trust has to
-        come from evidence. Tests, previews against realistic data
-        and automated review all produce that evidence, and all of
-        it runs in your pipeline. You can give agents as much
-        independence as your pipeline can check, and no more. If
-        the pipeline is slow, costly or easy to fool, a person
-        stays in every loop.
+        An agent can hand you a working change in a few minutes,
+        and another one a few minutes after that. Reading one
+        carefully takes a person about as long as it always has.
+        Agents didn't speed that part up at all. Your engineers
+        haven't slowed down. They just have far more to read than
+        they used to. Writing the code used to be the slow part.
+        These days it's deciding whether you trust it.
 
     - id: unread
       title: "Your pipeline runs code nobody has read."
       body: |
-        A build pipeline runs a change before any person approves
-        it. That was fine when a trusted colleague wrote every
-        change. With agents, the first thing to examine new code
-        is the machine that runs it. If that machine holds
-        production secrets, an unread change can reach them. Open
-        source projects solved this years ago. They never let an
-        unreviewed contribution run where secrets live. Treat
-        every unmerged change the same way, whoever wrote it.
+        Open a pull request and the pipeline starts running it
+        straight away. Review comes later, sometimes much later.
+        That order was fine when every change came from someone
+        you'd hired on purpose. Now an agent can write something
+        at two in the morning and have it tested and green before
+        anyone's awake. So the first reader of that code is your
+        build machine, and it isn't a suspicious reader. It runs
+        whatever it's given.
 
     - id: pools
       title: "Split your build machines by trust."
       body: |
-        Use two groups of build machines. The first runs every
-        unmerged change and can reach staging at most. The second
-        runs only approved, merged code and is the one route to
-        production. Nothing in the first group can call the
-        second. Most teams split machines by job size, with fast
-        ones for tests and large ones for builds. That saves money
-        and leaves the exposure unchanged. Splitting by trust
-        limits what a bad change can damage.
+        Most teams sort their build machines by size. Small ones
+        for tests, big ones for builds. It's tidy, and it has
+        nothing to do with safety. I'd sort them by what they're
+        allowed to reach. One group runs anything that hasn't been
+        merged and can see staging at most. The other runs only
+        approved code and is the one way into production. Then a
+        bad change in the first group is a bad afternoon and
+        nothing worse.
 
     - id: sandbox
       title: "A firm boundary lets agents work unsupervised."
       body: |
-        When the sandbox cannot touch production, you no longer
-        need to watch what happens inside it. Agents can install
-        packages, break things and try again without asking
-        anyone. The limit around the sandbox is what makes that
-        freedom safe. Your people stop reading every change and
-        start looking after the gate between the two pools. You
-        earn the ability to grant autonomy by building a boundary
-        you trust.
+        We fence playgrounds so nobody has to hover. I think about
+        agent sandboxes the same way. If the sandbox can't reach
+        production, I care a lot less about what an agent does in
+        there. It can install the wrong thing, break the build and
+        try again nine times while everyone's at lunch. The worst
+        case is a mess I delete. Without the fence, somebody has
+        to stand there and watch, and that somebody is usually
+        your best engineer.
 
     - id: owners
       title: "An agent that can edit the pipeline can approve itself."
       body: |
-        The files that define your pipeline decide which machines
-        a change runs on. If an agent can edit them, it can route
-        its own work to the release pool. Give those files named
-        human owners and require an owner's approval for any
-        change. Apply the same rule to approvals, so no agent
-        approves its own change. This is a small setting in most
-        tools, and it is the one that keeps the two pools separate
-        in practice.
+        Your pipeline is defined in a file. That file decides
+        which machines a change runs on and what it's allowed to
+        touch. It usually sits in the same repository as
+        everything else, so anything that can write code can
+        rewrite the rules too. An agent wouldn't need bad
+        intentions to do it. It'd just be trying to get a failing
+        build to pass. So give that file a human owner. We don't
+        let people mark their own homework, and I see no reason to
+        make an exception for software.
 
     - id: own
       title: "Metered checking gets rationed."
       body: |
-        A hosted Linux build minute costs $0.006, so $1,000 a
-        month buys about 2,800 hours. That runs out quickly when
-        every change triggers tests, a preview and an agent
-        review. When each minute is billed, teams skip checks to
-        save money. On machines you own, the cost is mostly fixed
-        and extra checks add little. They can also sit inside your
-        network, next to realistic test data. Small teams can
-        start on hosted machines with tighter permissions.
+        A hosted Linux build minute costs $0.006, which sounds
+        like nothing. For a while it is nothing. Then every change
+        kicks off a full test run, a preview and an agent review,
+        and one day the bill shows up on a slide. Somebody
+        reasonable suggests running fewer checks. And that's how
+        you end up trusting your agents less in order to save
+        money. People are careful with anything billed by the
+        minute. I'd rather they weren't careful with checking.
 
     - id: modernize
       title: "Your pipeline was built for people."
       body: |
-        Most pipelines assume a person pushes code a few times a
-        day and a colleague reads it. A team with agents needs a
-        fresh environment for every change, test data that behaves
-        like production, an identity for each agent and a record
-        of what each one touched. These items have sat on roadmaps
-        for years and lost out to feature work. Without them you
-        cannot let agents work alone, so the investment now has a
-        payoff you can point to.
+        Your pipeline assumes the people writing code go home at
+        night. It expects a handful of changes a day, each from
+        someone with a badge, each read by a teammate before
+        lunch. Agents don't work like that. One of them can open a
+        dozen changes while you're sitting in a single meeting,
+        and it'll do the same at 3 a.m. on a Sunday. None of this
+        makes your pipeline bad. It was built for a workforce that
+        took weekends, and it needs to learn who's who among the
+        new arrivals.
 
     - id: start
       title: "Start with permissions, then one team."
       body: |
-        Before buying anything, make sure unmerged code cannot
-        reach production secrets on the setup you have. It costs
-        little and removes the biggest risk. Then move one
-        repository's heavy jobs to a sandbox pool. Extend to the
-        team's other repositories. Add the release pool last. One
-        team will meet most of the problems a company-wide rollout
-        would, and it can solve them quickly. Keep hosted machines
-        available as the fallback throughout.
+        The first step is nearly free. Find out whether a change
+        that hasn't been merged can reach your production secrets
+        today. In plenty of setups it can, and closing that off is
+        a settings change. I'd do it before anyone starts pricing
+        infrastructure. After that, pick one team and move its
+        heaviest jobs into a sandbox. One team will run into most
+        of the problems, and it can fix them without a committee.
+        You can always add the committee later.
 
   terminal:
     knows: "How much work you can hand to agents depends on how well your pipeline can check it, and how firmly it limits what unmerged code can reach."
